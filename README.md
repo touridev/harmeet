@@ -1,4 +1,4 @@
-![Logo of the project](https://github.com/Lucasdfg07/NASA-space-apps-challenge/blob/master/public/readme_images/logo.jpeg)
+![Logo of the project](https://github.com/touridev/harmeet/blob/master/public/readme_images/logo.jpeg)
 
 
 ## HARMEET (NASA SPACE APPS COVID-19 EDITION)
@@ -75,15 +75,15 @@ Here are the technologies used in this project.
 ## How to use
   - Get start accessing http://covid-world.herokuapp.com/
   
-  ![Initial Page](https://github.com/Lucasdfg07/NASA-space-apps-challenge/blob/master/public/readme_images/1.png)
-  ![Initial Page](https://github.com/Lucasdfg07/NASA-space-apps-challenge/blob/master/public/readme_images/2.png)
-  ![Initial Page](https://github.com/Lucasdfg07/NASA-space-apps-challenge/blob/master/public/readme_images/3.png)
+  ![Initial Page](https://github.com/touridev/harmeet/blob/master/public/readme_images/1.png)
+  ![Initial Page](https://github.com/touridev/harmeet/blob/master/public/readme_images/2.png)
+  ![Initial Page](https://github.com/touridev/harmeet/blob/master/public/readme_images/3.png)
   
   - Choose a coutry to see the covid-19 statitics at thats region and relate it with the economic data that you can consult on https://tradingeconomics.com
   
-  ![Second Page](https://github.com/Lucasdfg07/NASA-space-apps-challenge/blob/master/public/readme_images/4.png)
-  ![Second Page](https://github.com/Lucasdfg07/NASA-space-apps-challenge/blob/master/public/readme_images/5.png)
-  ![Second Page](https://github.com/Lucasdfg07/NASA-space-apps-challenge/blob/master/public/readme_images/6.png)
+  ![Second Page](https://github.com/touridev/harmeet/blob/master/public/readme_images/4.png)
+  ![Second Page](https://github.com/touridev/harmeet/blob/master/public/readme_images/5.png)
+  ![Second Page](https://github.com/touridev/harmeet/blob/master/public/readme_images/6.png)
 
 
 ## Features
@@ -94,21 +94,14 @@ Here are the technologies used in this project.
 
 ## Links
   - Link of deployed application: http://covid-world.herokuapp.com/
-  - Repository: https://github.com/Lucasdfg07/NASA-space-apps-challenge
+  - Repository: https://github.com/touridev/harmeet
     - In case of sensitive bugs like security vulnerabilities, please contact
-      Lucassiqueiraferandes07@gmail.com directly instead of using issue tracker. We value your effort
+      ftorjob@gmail.com directly instead of using issue tracker. We value your effort
       to improve the security and privacy of this project!
 
   ## Versioning
 
   1.0.0.0
-
-
-  ## Authors
-  
-  * **Amanda Leal**: @slealamanda (https://github.com/slealamanda)
-  * **Lucas Diniz**: @lcsdiniz (https://github.com/lcsdiniz)
-  * **Lucas Siqueira**: @lucasdfg07 (https://github.com/Lucasdfg07)
 
   Please follow github and join us!
   Thanks to visiting me and good coding!
